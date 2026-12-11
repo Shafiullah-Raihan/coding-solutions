@@ -54,7 +54,7 @@ Sunday
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T15:49:42.136Z  
+**Submitted:** 2026-12-11T15:50:00.865Z  
 
 ```c_cpp
 // Solution as follows
