@@ -9,12 +9,12 @@
 What will be the output of this code?
 
 ```
-#include <iostream>
+#include <bits/stdc++.h>
 using namespace std;
 
 int main() {
     int a = 0;
-    int b = -10;
+    int b = 0;
 
     if (a >= b) {
         cout << "a is greater or equal to b. ";
@@ -23,7 +23,7 @@ int main() {
         cout << "At least one is 0. ";
     }
     if ((a == 0) && (b == 0)) {
-        cout << "Both are 0. "
+        cout << "Both are 0. ";
     }
     cout << "Program ends";
 }
@@ -35,7 +35,7 @@ int main() {
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T15:43:43.913Z  
+**Submitted:** 2026-12-11T15:44:05.951Z  
 
 ```cpp
 #include <bits/stdc++.h>
