@@ -64,7 +64,7 @@ Both methods achieve Call by Reference, but using references is often preferred 
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-12T15:14:59.525Z  
+**Submitted:** 2026-12-12T15:15:19.176Z  
 
 ```c_cpp
 #include <iostream>
