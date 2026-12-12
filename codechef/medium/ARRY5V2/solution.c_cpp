@@ -3,9 +3,8 @@ using namespace std;
 
 int main() {
 
-  string week[4] = {"Monday", "Tuesday", "Wednesday", "Thursday"};
-  cout << week[ 2 ] << endl;
-  cout << week[ 3 ];
+  int Num[6] = {10, 20, 30, 40, 50, 60};
+  cout << sizeof(Num) / 4;
 
   
 }
