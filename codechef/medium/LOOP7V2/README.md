@@ -24,7 +24,7 @@ Write a program which does the following
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-12T14:16:48.108Z  
+**Submitted:** 2026-12-12T14:16:59.072Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
