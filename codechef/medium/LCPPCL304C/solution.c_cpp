@@ -1,0 +1,19 @@
+// Complete the code
+
+#include <iostream>
+using namespace std;
+
+void printValue(int *ptr) {
+    if(ptr != nullptr) {
+        cout << "Value: " << *ptr << endl;
+    } else {
+        cout<< " Pointer is null"<<endl;
+        
+    }
+}
+
+int main() {
+    int *number = nullptr; 
+    printValue(number); 
+    return 0;
+}
