@@ -29,7 +29,7 @@ Explanation: The longest cycle in the graph is: 0 -> 1 -> 2 -> 3 -> 0. Therefore
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T15:08:03.418Z  
+**Submitted:** 2026-12-13T15:08:16.935Z  
 
 ```cpp
 class Solution {
@@ -50,7 +50,6 @@ class Solution {
             }
         }
 
-        // Remove from recursion stack
         dist[node] = -1;
         return tempAns;
     }
