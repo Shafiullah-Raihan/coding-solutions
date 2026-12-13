@@ -1,0 +1,9 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+	// your code goes here
+	float c = 30.0;
+	cout<< (c*9/5) + 32;
+
+}
