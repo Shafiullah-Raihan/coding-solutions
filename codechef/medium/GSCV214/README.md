@@ -4,37 +4,14 @@
 
 ## Problem
 
-### String mirror - Double strings
-
-Listen
-
-Write a program in the IDE which does the following
-
-- Accepts the count of test cases - t - in the 1st line First line of each test case consists of a string S
-- You need to perform the following operation Create a variable X which contains the string S concatenated with the string S Output X for each test case
-### Sample 1:
-Input
-Output
-
-```
-3
-ab
-bc
-cd
-```
-
-```
-abab
-bcbc
-cdcd
-```
+_Description not available._
 
 ## Solution
 
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T01:38:49.952Z  
+**Submitted:** 2026-12-13T01:38:32.511Z  
 
 ```c_cpp
 // Solution as follows
@@ -50,11 +27,11 @@ int main()
     //Run a loop to accept 't' inputs
     while (t--)
     {
-        string S, X;
-        cin >> S;
-        //Store the value of string S concatenated with itself to variable X
-        X = S + S;
-        cout << X << endl;
+        int N;
+        //accept 1 integer on the 1st line of each test case
+        cin >> N;
+        //output the negative integer - i.e. (-N)
+        cout << 0 - N << endl;
     }
 }
 ```
