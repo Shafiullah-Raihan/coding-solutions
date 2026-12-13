@@ -14,21 +14,18 @@ Output the following:
 
 ## Solution
 
-**Language:** C++  
+**Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T04:29:55.698Z  
+**Submitted:** 2026-12-13T04:30:02.870Z  
 
-```cpp
+```c_cpp
 #include <bits/stdc++.h>
 using namespace std;
 
 int main() {
-	// your code goes here
-	int t1 = 1430, t2= 1615;
-	int ans= t2 - t1;
-	
-
+    char name = 'D';
+    cout<<(name == 'C' || name == 'A');
 }
 
 ```
