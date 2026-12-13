@@ -16,7 +16,6 @@ class Solution {
             }
         }
 
-        // Remove from recursion stack
         dist[node] = -1;
         return tempAns;
     }
