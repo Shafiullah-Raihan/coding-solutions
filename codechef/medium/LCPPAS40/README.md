@@ -26,12 +26,12 @@ Coding on CodeChef - 18
 
 ## Solution
 
-**Language:** C++  
+**Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T04:40:07.936Z  
+**Submitted:** 2026-12-13T04:40:14.598Z  
 
-```cpp
+```c_cpp
 #include <iostream>
 using namespace std;
 
@@ -44,7 +44,7 @@ int main() {
     cout<<"Coding - "<< ek <<endl;
     cout<< "on - "<< dui<<endl;
     cout<< "CodeChef - "<< tin<<endl;
-    cout<< "Coding on CodeChef - "<< ek+dui+tin;
+    cout<< "Coding on CodeChef - "<< ek+dui+tin+2;
     
 
 
