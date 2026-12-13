@@ -14,7 +14,7 @@ Given the temperature in Celsius (30 deg C), calculate the temperature in Fahren
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T04:21:31.987Z  
+**Submitted:** 2026-12-13T04:21:33.047Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
