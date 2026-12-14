@@ -4,31 +4,56 @@
 
 ## Problem
 
-_Description not available._
+Write a program that takes a lowercase English alphabet character as input and uses a 'switch' statement to determine if it's a  **Vowel**  or  **Consonant**.
+
+### Sample 1:
+Input
+Output
+
+```
+i
+```
+
+```
+Vowel
+```
 
 ## Solution
 
-**Language:** C++  
+**Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T13:16:41.039Z  
+**Submitted:** 2026-12-14T13:19:11.438Z  
 
-```cpp
+```c_cpp
 #include <iostream>
-
 using namespace std;
 
 int main() {
-    int num;
-    cin >> num;
+  char ch;
+  cin >> ch;
 
-    // Complete the code
-    if(num%3 ==0 && num % 5 == 0)
-    {
-        
-    }
+  switch(ch) {
+    // Update your code below this line
+    case 'a':
+    cout<< "Vowel";break;
+    case 'e':
+    cout<< "Vowel";break;
+    case 'i':
+    cout<< "Vowel";break;
+    case 'o':
+    cout<< "Vowel";break;
+    case 'u':
+    cout<< "Vowel";break;
+    default:
+    cout<< "Consonant";
 
-    return 0;
+
+
+
+  }
+
+  return 0;
 }
 ```
 
