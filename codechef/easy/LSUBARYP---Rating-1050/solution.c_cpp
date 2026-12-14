@@ -1,0 +1,25 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n;
+    cin >> n;
+
+    int arr[20];
+    for (int i = 0; i < n; i++) {
+        cin >> arr[i];
+    }
+
+    // Print all continuous subarrays
+    for (int i = 0; i < n; i++) {
+        for (int j = i; j < n; j++) {
+            for (int k = i; k <= j; k++) {
+                cout << arr[k];
+                if (k < j) cout << " ";
+            }
+            cout << "\n";
+        }
+    }
+
+    return 0;
+}
