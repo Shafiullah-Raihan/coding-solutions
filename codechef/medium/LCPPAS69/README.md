@@ -4,36 +4,58 @@
 
 ## Problem
 
-_Description not available._
+Write a program that checks if a given number is divisible by both 3 and 5.
+
+[ **Note:**  Print the output in the same format as given below.]
+
+### Sample 1:
+Input
+Output
+
+```
+15
+```
+
+```
+Divisible by both 3 and 5
+```
+
+### Sample 2:
+Input
+Output
+
+```
+20
+```
+
+```
+Not divisible by both 3 and 5
+```
 
 ## Solution
 
-**Language:** c_cpp  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T13:15:21.034Z  
+**Submitted:** 2026-12-14T13:16:39.992Z  
 
-```c_cpp
+```cpp
 #include <iostream>
+
 using namespace std;
 
 int main() {
-	// your code goes here
-	int year;cin>>year;
-	if(year%400 ==0)
-	{
-	    cout<< "Leap year";
-	}
-	else if(year%4 == 0 && (year%100 != 0))
-	{
-	    cout<< "Leap year";
-	}
-	else{
-	    cout<< "Not a leap year";
-	}
+    int num;
+    cin >> num;
 
+    // Complete the code
+    if(num%3 ==0 && num % 5 == 0)
+    {
+        
+    }
+
+    return 0;
 }
-
 ```
 
 ---
