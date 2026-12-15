@@ -4,47 +4,32 @@
 
 ## Problem
 
-Write a function named  **calculatePower**  that takes two integer,  **base**  and  **exponent**  respectively, and returns the result of raising  **base**  to the power of  **exponent**.
-
-### Sample 1:
-Input
-Output
-
-```
-2 3
-```
-
-```
-8
-```
-
-### Explanation:
-
-23 = 8
+_Description not available._
 
 ## Solution
 
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T07:09:47.759Z  
+**Submitted:** 2026-12-15T07:09:07.673Z  
 
 ```c_cpp
-#include <bits/stdc++.h>
+#include <iostream>
 using namespace std;
 
-int calculatePower(int base, int exponent) {
-    // Complete the function
-    return pow(base,exponent);
-    
+int calculateArea(int length, int width) {
+    // Complete this function
+    return length*width;
 }
 
 int main() {
-    int base, exponent;
-    cin >> base >> exponent;
-    int result = calculatePower(base, exponent);
-    cout << result;
+    int length, width;
+    // take length and width as input
+    cin>>length>>width;
 
+    int area = calculateArea(length, width);
+    cout << area;
+    
     return 0;
 }
 ```
