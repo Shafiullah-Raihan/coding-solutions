@@ -45,7 +45,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T06:58:56.269Z  
+**Submitted:** 2026-12-15T06:59:32.420Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -53,8 +53,9 @@ using namespace std;
 
 int main() {
 	// your code goes here
-	int n;cin>>n;
-	int ans=1;
+	using ll = long long;
+	ll n;cin>>n;
+	ll ans=1;
 	for(int i=1;i<=n;i++) ans*=i;
 	cout<<ans;
 
