@@ -1,0 +1,36 @@
+#include <bits/stdc++.h>
+
+using namespace std;
+const int mx = 1e5+123;
+vector<bool>prime(mx,true);
+void primeGen() {
+    // complete the funciton 
+    prime[0] = prime[1] = false;
+    for(int i=2;i*i<=mx;i++)
+    {
+        if(prime[i])
+        {
+            for(int j=2*i;j<=mx;j+=i)
+            {
+                prime[j] = false;
+            }
+        }
+        
+    }
+    
+}
+
+int main()
+{
+    // complete the funciton 
+    primeGen();
+    
+    int a,b;cin>>a>>b;
+    for(int i=a;i<=b;i++)
+    {
+        if(prime[i])
+        {
+            cout<< i<< endl;
+        }
+    }
+}
