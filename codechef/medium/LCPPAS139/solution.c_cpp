@@ -1,17 +1,18 @@
-#include <bits/stdc++.h>
+#include <iostream>
 using namespace std;
 
-int calculatePower(int base, int exponent) {
-    // Complete the function
-    return pow(base,exponent);
-    
+int calculateArea(int length, int width) {
+    // Complete this function
+    return length*width;
 }
 
 int main() {
-    int base, exponent;
-    cin >> base >> exponent;
-    int result = calculatePower(base, exponent);
-    cout << result;
+    int length, width;
+    // take length and width as input
+    cin>>length>>width;
 
+    int area = calculateArea(length, width);
+    cout << area;
+    
     return 0;
 }
