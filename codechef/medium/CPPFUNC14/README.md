@@ -62,12 +62,12 @@ The difference between these values is $1$.
 
 ## Solution
 
-**Language:** C++  
+**Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T07:05:04.797Z  
+**Submitted:** 2026-12-15T07:06:51.064Z  
 
-```cpp
+```c_cpp
 #include <iostream>
 #include <cstdlib> // for std::abs
 
@@ -81,7 +81,7 @@ int total(int x, int y) {
     return x + y;
 }
 
-int (abs_diff) {
+int abs_diff(int a,int b) {
     return abs(a - b);
 }
 
