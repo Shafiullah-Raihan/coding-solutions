@@ -28,39 +28,31 @@ Explanation: Since the second string is empty, no common substring exists.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0.89 s  
+**Runtime:** 1.02 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-20T15:55:55.338Z  
+**Submitted:** 2026-12-21T16:57:35.052Z  
 
 ```cpp
 class Solution {
   public:
     int longCommSubstr(string &s1, string &s2) {
         int m = s1.length();
-        int n = s2.length();
+            int n = s2.length();
 
-        // Create a 1D array to store the previous row's results
-        vector<int> prev(n + 1, 0);
+            vector<vector<int>> dp(m + 1, vector<int>(n + 1, 0));
 
-        int res = 0;
-        for (int i = 1; i <= m; i++) {
-
-            // Create a temporary array to store the current row
-            vector<int> curr(n + 1, 0);
-
-            for (int j = 1; j <= n; j++) {
-                if (s1[i - 1] == s2[j - 1]) {
-                    curr[j] = prev[j - 1] + 1;
-                    res = max(res, curr[j]);
-                } else {
-                    curr[j] = 0;
+            int res = 0;
+            for (int i = 1; i <= m; i++) {
+                for (int j = 1; j <= n; j++) {
+                    if (s1[i - 1] == s2[j - 1]) {
+                        dp[i][j] = dp[i - 1][j - 1] + 1;
+                        res = max(res, dp[i][j]);
+                    } else {
+                        dp[i][j] = 0;
+                    }
                 }
             }
-
-            // Move the current row's data to the previous row
-            prev = curr;
-        }
-        return res;
+            return res;
     }
 };
 ```
