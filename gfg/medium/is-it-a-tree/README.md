@@ -29,9 +29,9 @@ Explanation: Every node is connected and the graph has no cycles, so it is a tre
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0.17 s  
+**Runtime:** 0.18 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-17T14:30:08.875Z  
+**Submitted:** 2026-12-24T10:51:07.432Z  
 
 ```cpp
 class Solution {
